@@ -1,13 +1,13 @@
 Hi! This is the bulletin board for my colleagues.
-***
+
 
 Please use various functions of wiki page
 
-***
+
 project 1. over-weight detection program
 priject 2. voice recognition kiosk program 
 
-***
+
 procedure
 1] 사회적 이슈 조사 및 서비스 설계
 2] 데이터 관련 가용성 분석
