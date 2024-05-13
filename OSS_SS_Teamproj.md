@@ -5,8 +5,9 @@ Please use various functions of wiki page
 
 
 # PROJECTS
-project 1. over-weight detection program
-project 2. voice recognition kiosk program 
+* project 1. over-weight detection program
+
+* project 2. voice recognition kiosk program 
 
 
 # PROJECT PROCEDURES AND DEADLINES
