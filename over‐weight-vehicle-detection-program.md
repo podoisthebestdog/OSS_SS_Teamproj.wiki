@@ -45,4 +45,4 @@ https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&cont
 개발도구 분석
 (모델에 사용된 library, 언어, 알고리즘 분석)
   > facebook_object-detection-model_detectron (https://github.com/podoisthebestdog/detectron2)
-    : python based language
+    : python based 
