@@ -57,3 +57,7 @@
   > [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)
 
   > [EasyOCR](https://github.com/JaidedAI/EasyOCR?tab=readme-ov-file)
+
+  > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS)
+
+  > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5)
