@@ -4,6 +4,8 @@
   >무시무시한 과적 화물차…벌금은 고작 '20만 원' (https://www.newsis.com/view/?id=NISX20240427_0002715560&cID=10201&pID=10200)
 
   >화물차 정비불량 단속 두달간 775건 입건…과적 1000건 적발 (https://news.heraldcorp.com/view.php?ud=20240501050019)
+
+  >‘오차 58% 과적단속기’ 총리실 “감사 지시”…15곳 가운데 11곳은 교체 (https://news.kbs.co.kr/news/pc/view/view.do?ncd=7961160&ref=A) [(보도자료)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156629899&call_from=rsslink)
 * 논문
   > 이창목,전왕수,and 이상용. "Yolo와 후처리 알고리즘을 이용한 실시간 적재/과적차량 판단 시스템." 한국지능시스템학회논문지 33.5 (2023): 414-422.
 https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=55140c1a1002ad9c47de9c1710b0298d
