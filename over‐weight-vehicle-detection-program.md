@@ -3,6 +3,9 @@
 * 기사
 * 논문
 * 통계자료
+  >  [과적 단속실적(2018년~2023년 9월)](https://github.com/podoisthebestdog/OSS_SS_Teamproj/blob/main/research%20data/%EA%B3%BC%EC%A0%81%20%EB%8B%A8%EC%86%8D%EC%8B%A4%EC%A0%81(2018%EB%85%84~2023%EB%85%84%209%EC%9B%94).csv), 공공데이터포털
+
+  >  [ETC_제한차량 단속실적(총괄)(2007년~2023년)](https://github.com/podoisthebestdog/OSS_SS_Teamproj/blob/main/research%20data/ETC_%EC%A0%9C%ED%95%9C%EC%B0%A8%EB%9F%89%20%EB%8B%A8%EC%86%8D%EC%8B%A4%EC%A0%81(%EC%B4%9D%EA%B4%84)(2007%EB%85%84~2023%EB%85%84).csv), 한국도로공사 고속도로 공공데이터포털
 
 ### 서비스설계
 - 서비스의 기능
