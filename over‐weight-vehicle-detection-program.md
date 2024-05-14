@@ -5,7 +5,7 @@
   > 이창목,전왕수,and 이상용. "Yolo와 후처리 알고리즘을 이용한 실시간 적재/과적차량 판단 시스템." 한국지능시스템학회논문지 33.5 (2023): 414-422.
 https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=55140c1a1002ad9c47de9c1710b0298d
 > 
-[Yolo와 후처리 알고리즘을 이용한 실시간 적재과적차량 판단 시스템.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304105/Yolo.pdf)
+>[Yolo와 후처리 알고리즘을 이용한 실시간 적재과적차량 판단 시스템.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304105/Yolo.pdf)
 
 >[객체 인식 모델을 활용한 적재 불량 화물차 탐지 시스템.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304098/default.pdf)
 
