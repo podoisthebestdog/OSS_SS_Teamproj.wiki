@@ -27,7 +27,7 @@ https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&cont
   > 차량번호 저장 및 출력
 
 - 예상 서비스 사용자/기관 
-  -> 도로교통부
+  > 도로교통부
 
 - 서비스의 기대효과  
   > 과적차량의 수를 감소시켜 과적차량으로 인한 교통사고 건수 감소 
