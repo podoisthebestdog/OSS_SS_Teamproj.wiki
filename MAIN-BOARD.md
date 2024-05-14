@@ -5,7 +5,7 @@ Please use various functions of wiki page
 
 
 # PROJECTS
-* project 1. over-weight detection program
+* project 1. over-load detection program
 
 * project 2. voice recognition kiosk program 
 
