@@ -2,6 +2,16 @@
 ### 과적합 차량 사회적 이슈 조사
 * 기사
 * 논문
+  > 이창목,전왕수,and 이상용. "Yolo와 후처리 알고리즘을 이용한 실시간 적재/과적차량 판단 시스템." 한국지능시스템학회논문지 33.5 (2023): 414-422.
+https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=55140c1a1002ad9c47de9c1710b0298d
+> 
+[Yolo와 후처리 알고리즘을 이용한 실시간 적재과적차량 판단 시스템.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304105/Yolo.pdf)
+
+[객체 인식 모델을 활용한 적재 불량 화물차 탐지 시스템.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304098/default.pdf)
+
+[학습 기반 영상처리 분석을 통한 적재불량 차량 단속 시스템 개발.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304111/default.pdf)
+년~2023년 9월)]
+
 * 통계자료
   >  [과적 단속실적(2018년~2023년 9월)](https://github.com/podoisthebestdog/OSS_SS_Teamproj/blob/main/research%20data/%EA%B3%BC%EC%A0%81%20%EB%8B%A8%EC%86%8D%EC%8B%A4%EC%A0%81(2018%EB%85%84~2023%EB%85%84%209%EC%9B%94).csv), 공공데이터포털
 
