@@ -53,3 +53,7 @@
     : python based
 
   > [yolov5](https://github.com/ultralytics/yolov5) 
+
+  > [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)
+
+  > [EasyOCR](https://github.com/JaidedAI/EasyOCR?tab=readme-ov-file)
