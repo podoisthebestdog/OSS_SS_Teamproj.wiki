@@ -58,6 +58,7 @@
 
   > [Awesome Korean Speech Recognition](https://github.com/rtzr/Awesome-Korean-Speech-Recognition) : 한국어 음성인식, API별로 에러율 측정, 한국어 음성인식 평가 방법에 대한 소개
 
+  > [KoNLPY](https://github.com/konlpy/konlpy): 한국어 자연어처리 파이썬 패키지
 
   > [Open-Source Toolkit for End-to-End Korean Automatic Speech Recognition](https://github.com/sooftware/kospeech)
 
