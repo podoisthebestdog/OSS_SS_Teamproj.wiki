@@ -6,6 +6,8 @@
 
   > ["인건비 무섭다"…외식업체 무인주문기 '폭풍 도입'](https://view.asiae.co.kr/article/2024051414363912167)
 
+  > [[이슈진단] 키오스크 주문하다 속 터진다… 노인들에 높기만 한 디지털 장벽](https://www.skyedaily.com/news/news_view.html?ID=216379)
+
 * 논문
 
   > [음성기반 대화형 서비스 키오스크 설계 및 구현](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO202229454517073)
