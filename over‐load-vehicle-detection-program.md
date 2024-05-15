@@ -62,4 +62,4 @@
 
   > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS)
 
-  > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5)
+  > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) : 차량 번호표 인식 모델
