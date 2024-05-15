@@ -18,6 +18,8 @@
 
 * 통계자료
 
+  > [포스단말기 및 무인주문기 사용 여부](https://kosis.kr/statHtml/statHtml.do?orgId=114&tblId=DT_114054_014)
+
 ### 서비스 설계
 - 서비스의 기능
 
