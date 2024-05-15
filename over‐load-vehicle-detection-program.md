@@ -56,10 +56,14 @@
 
   > [yolov5](https://github.com/ultralytics/yolov5) 
 
-  > [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)
+  > [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch) 
+    : 이미지 기반 텍스트인식 및 출력 모델(색상화소)
 
-  > [EasyOCR](https://github.com/JaidedAI/EasyOCR?tab=readme-ov-file) : 이미지 기반 언어인식 및 출력 모델
+  > [EasyOCR](https://github.com/JaidedAI/EasyOCR?tab=readme-ov-file) 
+    : 이미지 기반 텍스트인식 및 출력 모델 (NLP)
 
-  > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS) : 영상이미지 기반 차종인식(버스, 승용, 트럭) 및 거리계산 기반 동작명령모델
+  > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS) 
+    : 영상이미지 기반 차종인식(버스, 승용, 트럭) 및 거리계산 기반 동작명령모델
 
-  > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) : 이미지 기반 차량 번호표 인식 모델
+  > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) 
+    : 이미지 기반 차량 번호 인식 모델
