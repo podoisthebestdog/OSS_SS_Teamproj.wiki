@@ -52,9 +52,9 @@
 개발도구 분석
 (모델에 사용된 library, 언어, 알고리즘 분석)
   > [facebook_object-detection-model_detectron](https://github.com/podoisthebestdog/detectron2)
-    : python based
+    : 영상이미지 기반 객체분석모델
 
-  > [yolov5](https://github.com/ultralytics/yolov5) 
+  > [yolov5](https://github.com/ultralytics/yolov5) : 영상인식을 위한 모델학습훈련용 모델 
 
   > [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch) 
     : 이미지 기반 텍스트인식 및 출력 모델(색상화소)
