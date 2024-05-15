@@ -14,6 +14,8 @@
 
   > [키오스크를 이용한 장애인 및 약자를 위한 음성인식 주문시스템](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=NPAP13343006&dbt=NPAP)
 
+  > [고령층을 위한 패스트푸드점 AI 음성인식 키오스크 인터페이스의 사용성 비교 평가](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002825792)
+
 * 통계자료
 
 ### 서비스 설계
