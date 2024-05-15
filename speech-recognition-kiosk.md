@@ -6,6 +6,9 @@
 
 * 논문
 
+  > [음성기반 대화형 서비스 키오스크 설계 및 구현](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO202229454517073)
+
+
 * 통계자료
 
 ### 서비스 설계
