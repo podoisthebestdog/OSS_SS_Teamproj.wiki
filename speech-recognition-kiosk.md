@@ -2,6 +2,8 @@
 ### 음성인식 키오스크
 * 기사
 
+  > [어르신도 장애인도 음식 주문 키오스크 앞에서 당황하지 않게](https://www.korea.kr/news/policyNewsView.do?newsId=148879041)
+
 * 논문
 
 * 통계자료
@@ -39,6 +41,8 @@
 ***
 # #4
 개발도구 분석
+
+  > [Open-Source Toolkit for End-to-End Korean Automatic Speech Recognition](https://github.com/sooftware/kospeech)
 
 ***
 # **#5** 
