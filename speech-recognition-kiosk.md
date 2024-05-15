@@ -4,6 +4,8 @@
 
   > [어르신도 장애인도 음식 주문 키오스크 앞에서 당황하지 않게](https://www.korea.kr/news/policyNewsView.do?newsId=148879041)
 
+  > ["인건비 무섭다"…외식업체 무인주문기 '폭풍 도입'](https://view.asiae.co.kr/article/2024051414363912167)
+
 * 논문
 
   > [음성기반 대화형 서비스 키오스크 설계 및 구현](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO202229454517073)
