@@ -60,6 +60,6 @@
 
   > [EasyOCR](https://github.com/JaidedAI/EasyOCR?tab=readme-ov-file)
 
-  > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS)
+  > [Vehicle-CV-ADAS](https://github.com/jason-li-831202/Vehicle-CV-ADAS) : 차종인식(버스, 승용, 트럭) 및 거리계산 기반 동작명령모델
 
   > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) : 차량 번호표 인식 모델
