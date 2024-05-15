@@ -15,6 +15,8 @@
 
   >[학습 기반 영상처리 분석을 통한 적재불량 차량 단속 시스템 개발.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15304111/default.pdf)
 
+  >[Identifying the Weight of a Moving Vehicle using Computer Vision](https://ijrpr.com/uploads/V4ISSUE12/IJRPR20573.pdf)
+
 
 * 통계자료
   >  [과적 단속실적(2018년~2023년 9월)](https://github.com/podoisthebestdog/OSS_SS_Teamproj/blob/main/research%20data/%EA%B3%BC%EC%A0%81%20%EB%8B%A8%EC%86%8D%EC%8B%A4%EC%A0%81(2018%EB%85%84~2023%EB%85%84%209%EC%9B%94).csv), 공공데이터포털
