@@ -80,7 +80,9 @@
   > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) 
     : 이미지 기반 차량 번호 인식 모델
 ***
-# **#5** 개발 일정 관리 및 버전 관리 (Github 기반 공유)
+# **#5** 
+개발 일정 관리 및 버전 관리 (Github 기반 공유)
 
 ***
-# **#6** 개발 결과 검증 및 디버깅(개선)
+# **#6** 
+개발 결과 검증 및 디버깅(개선)
