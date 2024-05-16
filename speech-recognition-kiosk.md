@@ -68,6 +68,8 @@
 
   > [Open-Source Toolkit for End-to-End Korean Automatic Speech Recognition](https://github.com/sooftware/kospeech)
 
+  > [파이썬으로 배우는 음성인식](https://github.com/bjpublic/python_speech_recognition): 다카시마 료이치 저, 정권우 옮김. 도서의 소스코드
+
 ***
 # **#5** 
 개발 일정 관리 및 버전 관리 (Github 기반 공유)
