@@ -16,6 +16,7 @@
      : 초음파 사용
 
   > [AI를 활용한 대화형 음성인식 키오스크](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=NPAP14388930&dbt=NPAP)
+     : AI 음성인식 키오스크 설계 
 
   > [키오스크를 이용한 장애인 및 약자를 위한 음성인식 주문시스템](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=NPAP13343006&dbt=NPAP)
 
