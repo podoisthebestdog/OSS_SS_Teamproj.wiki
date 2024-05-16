@@ -7,7 +7,7 @@ Please use various functions of wiki page
 # PROJECTS
 * project 1. over-load detection program
 
-* project 2. voice recognition kiosk program 
+* project 2. speech recognition kiosk program 
 
 
 # PROJECT PROCEDURES AND DEADLINES
