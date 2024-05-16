@@ -18,10 +18,10 @@
 
 * 조사자료 추합 및 프로젝트 제안 보고서 작성
 
-> 제안서
-[Team Project Proposal_speech recognition kiosk.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15329898/Team.Project.Proposal_speech.recognition.kiosk.pdf)
+* 제안서
+>[Team Project Proposal_speech recognition kiosk.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15329898/Team.Project.Proposal_speech.recognition.kiosk.pdf)
 
-[Team Project Proposal_over-load vehicle detection program.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15329900/Team.Project.Proposal_over-load.vehicle.detection.program.pdf)
+>[Team Project Proposal_over-load vehicle detection program.pdf](https://github.com/podoisthebestdog/OSS_SS_Teamproj/files/15329900/Team.Project.Proposal_over-load.vehicle.detection.program.pdf)
 
 > 다음 회의 일정 : 제안서 답신일
 
