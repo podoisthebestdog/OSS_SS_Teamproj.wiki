@@ -11,9 +11,9 @@
 * 논문
 
   > [음성기반 대화형 서비스 키오스크 설계 및 구현](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO202229454517073)
-
+     
   > [음성인식 기능을 이용한 시각장애인용 키오스크](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO202229961569629&dbt=NART)
-
+     : 초음파 사용
   > [AI를 활용한 대화형 음성인식 키오스크](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=NPAP14388930&dbt=NPAP)
 
   > [키오스크를 이용한 장애인 및 약자를 위한 음성인식 주문시스템](https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=NPAP13343006&dbt=NPAP)
