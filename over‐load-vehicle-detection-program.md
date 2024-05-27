@@ -41,6 +41,9 @@
 # **#2**
 데이터 가용성 분석
 - 필요한 모델 및 모델에 fitting하기 위한 데이터 조사
+
+(과적차량 도로 위험 데이터)[https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=530] - jpg
+
 - 데이터의 형식(이미지/텍스트, 과적 차량의 종류 및 분류기준, 필요수량)
 
 ***
