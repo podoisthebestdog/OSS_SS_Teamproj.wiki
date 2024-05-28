@@ -82,6 +82,9 @@
 
   > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) 
     : 이미지 기반 차량 번호 인식 모델
+
+  > YOLOv8(https://github.com/ultralytics/ultralytics?tab=readme-ov-file)
+    : 이미지(jpg) 및 동영상(mp4)의 객체 탐지 모델
 ***
 # **#5** 
 개발 일정 관리 및 버전 관리 (Github 기반 공유)
