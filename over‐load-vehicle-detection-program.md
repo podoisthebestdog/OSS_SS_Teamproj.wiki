@@ -42,7 +42,10 @@
 데이터 가용성 분석
 - 필요한 모델 및 모델에 fitting하기 위한 데이터 조사
 
-[과적차량 도로 위험 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=530) - jpg
+  >[과적차량 도로 위험 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=530) - jpg
+
+  >[roboflow](https://universe.roboflow.com/search?q=overload%20vehicle)
+  : YOLOv8 등 모델에 맞는 포맷의 데이터 다운 및 커스텀 데이터 생성 가능
 
 - 데이터의 형식(이미지/텍스트, 과적 차량의 종류 및 분류기준, 필요수량)
 
@@ -83,7 +86,7 @@
   > [Vehicle-Number-Plate-Detection-using-Yolov5](https://github.com/mnusrat786/Vehicle-Number-Plate-Detection-using-Yolov5) 
     : 이미지 기반 차량 번호 인식 모델
 
-  > YOLOv8(https://github.com/ultralytics/ultralytics?tab=readme-ov-file)
+  > [YOLOv8](https://github.com/ultralytics/ultralytics?tab=readme-ov-file)
     : 이미지(jpg) 및 동영상(mp4)의 객체 탐지 모델
 ***
 # **#5** 
