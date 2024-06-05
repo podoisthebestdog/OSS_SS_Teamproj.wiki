@@ -44,6 +44,8 @@
 
   >[과적차량 도로 위험 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=530) - jpg
 
+  >[차량 번호판 인식 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=172)
+
   >[roboflow](https://universe.roboflow.com/search?q=overload%20vehicle)
   : YOLOv8 등 모델에 맞는 포맷의 데이터 다운 및 커스텀 데이터 생성 가능
 
